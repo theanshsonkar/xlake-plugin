@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "xlake": {
+      "type": "http",
+      "url": "https://api.xlake.site/mcp"
+    }
+  }
+}

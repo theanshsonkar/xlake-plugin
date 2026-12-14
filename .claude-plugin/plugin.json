@@ -1,0 +1,28 @@
+{
+  "name": "xlake",
+  "displayName": "Xlake",
+  "version": "0.1.0",
+  "description": "Find scholarships, fellowships, research programmes, grants, internships and hackathons, each with its official link, deadline proof and the date Xlake last checked it.",
+  "author": {
+    "name": "Xlake",
+    "url": "https://xlake.site"
+  },
+  "homepage": "https://xlake.site/claude",
+  "repository": "https://github.com/theanshsonkar/xlake-plugin",
+  "license": "MIT",
+  "keywords": [
+    "scholarships",
+    "fellowships",
+    "research",
+    "internships",
+    "grants",
+    "hackathons",
+    "students",
+    "deadlines"
+  ],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://xlake.site/mcp",
+  "supportUrl": "https://xlake.site/support",
+  "privacyPolicyUrl": "https://xlake.site/privacy",
+  "termsOfServiceUrl": "https://xlake.site/terms"
+}

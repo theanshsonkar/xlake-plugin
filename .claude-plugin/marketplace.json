@@ -1,0 +1,15 @@
+{
+  "name": "xlake",
+  "description": "The Xlake plugin: verified student opportunities with official links and deadlines.",
+  "owner": {
+    "name": "Xlake",
+    "url": "https://xlake.site"
+  },
+  "plugins": [
+    {
+      "name": "xlake",
+      "source": "./",
+      "description": "Scholarships, fellowships, research, grants, internships and hackathons from official pages, through the Xlake MCP server."
+    }
+  ]
+}
